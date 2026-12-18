@@ -68,6 +68,13 @@ To prove $`(a \cdot (b \times c)) a = (a \times b) \times (a \times c)`$, apply 
 
 Combining these steps gives: $`(a\times b)\times (a\times c)=\big(a\cdot (b\times c)\big)a`$
 
+### Geometric Intuition
+
+- The vector $`a \times b`$ is perpendicular to the plane containing $`a`$⁠ and $`b`$⁠.
+- The vector \(a \times c\) is perpendicular to the plane containing $`a`$ and $`c`$.
+- Taking the cross product $`(a \times b) \times (a \times c)`$ produces a vector perpendicular to both normal
+  vectors, forcing it to lie along the line of intersection of the two planes—which is the direction of vector $`a`$⁠.
+
 
 
 ## Difference between Vector Triple Product and Scalar Triple Product
