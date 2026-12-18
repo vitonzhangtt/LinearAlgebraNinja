@@ -2,12 +2,13 @@
 
 
 
-## Scalar triple product
-The **scalar triple product** (also called the **mixed product**, **box product**, <br>
-or **triple scalar product**) is defined as the dot product of one of the vectors with <br>
-the cross product of the other two.
+## Scalar Triple Product
 
-Let $`a`, $`b`$, $`c`$ are vectors, then $`\mathbf{a}\cdot(\mathbf{b}\times \mathbf{c})`$ is **scalar triple product**.
+The **scalar triple product** (also called the **mixed product**, **box product**, <br>
+or **triple scalar product**) is defined as the **dot product** of one of the vectors with <br>
+the **cross product** of the other two.
+
+Let $`a`$, $`b`$, $`c`$ are vectors, then $`\mathbf{a}\cdot(\mathbf{b}\times \mathbf{c})`$ is **scalar triple product**.
 
 ### Property
 
