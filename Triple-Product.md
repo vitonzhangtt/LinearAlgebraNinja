@@ -38,7 +38,36 @@ $`{\displaystyle (\mathbf {a} \cdot (\mathbf {b} \times \mathbf {c} ))\,\mathbf 
 #### The ratio of the triple product and the product of the three vector norms is known as a **polar sine**:
 
 
-## Vector triple product
+## Vector Triple Product
+
+
+
+
+## Proof: $`(a \cdot (b \times c)) a = (a \times b) \times (a \times c)`$
+
+To prove $`(a \cdot (b \times c)) a = (a \times b) \times (a \times c)`$, apply the **vector triple product** <br>
+("BAC-CAB") rule to the right-hand side.
+
+### Algebraic Proof
+
+- Recall the **vector triple product identity**(): <br>
+  For any three vectors $`u, v, w \in \mathbb{R}^3`$: <br>
+  $`u\times (v\times w)=v(u\cdot w)-w(u\cdot v)`$
+- **Group the right-hand side to match this pattern**: <br>
+  Let $`u = (a \times b)`$, $`v = a`$, and $`w = c`$: <br>
+  $`(a\times b)\times (a\times c)=u\times (v\times w)`$
+- **Apply the BAC-CAB expansion**: <br>
+  $`(a\times b)\times (a\times c)=a\big((a\times b)\cdot c\big)-c\big((a\times b)\cdot a\big)`$
+- **Simplify the second term to zero**: <br>
+  Because the cross product $`a \times b`$ is perpendicular to $`a`$⁠, their dot product is zero: <br>
+  $`(a\times b)\cdot a=0 \implies c\big((a\times b)\cdot a\big)=0`$
+- **Apply the scalar triple product identity to the first term**: <br>
+  Using the cyclic shift rule $`(a \times b) \cdot c = a \cdot (b \times c)`$ and rearranging the <br>
+  scalar multiplier to the front: <br>
+  $`a\big((a\times b)\cdot c\big)=\big(a\cdot (b\times c)\big)a`$
+
+Combining these steps gives: $`(a\times b)\times (a\times c)=\big(a\cdot (b\times c)\big)a`$
+
 
 
 ## Difference between Vector Triple Product and Scalar Triple Product
