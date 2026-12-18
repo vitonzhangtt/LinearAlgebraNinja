@@ -49,6 +49,7 @@ while the vector triple product produces a **new 3D vector**.
 ### Side-by-Side Comparison 
 
 |Feature|Scalar Triple Product|Vector Triple Product|
+|-|-|-|
 |Formula|$`a \cdot (b \times c)`$ |$`a \times (b \times c)`$|
 |Operations Used|One dot product and one cross product|Two cross products|
 |Output Type|Scalar (real number)|Vector (in $`\mathbb{R}^{3}`$⁠)|
