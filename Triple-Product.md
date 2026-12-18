@@ -41,5 +41,44 @@ $`{\displaystyle (\mathbf {a} \cdot (\mathbf {b} \times \mathbf {c} ))\,\mathbf 
 ## Vector triple product
 
 
+## Difference between Vector Triple Product and Scalar Triple Product
+
+The main difference is their output: the scalar triple product produces a **single number** (a scalar), <br>
+while the vector triple product produces a **new 3D vector**.
+
+### Side-by-Side Comparison 
+
+|Feature|Scalar Triple Product|Vector Triple Product|
+|Formula|$`a \cdot (b \times c)`$ |$`a \times (b \times c)`$|
+|Operations Used|One dot product and one cross product|Two cross products|
+|Output Type|Scalar (real number)|Vector (in $`\mathbb{R}^{3}`$⁠)|
+|Geometric Meaning|Signed volume of the parallelepiped formed by $`a`$⁠, $`b`$⁠, and $`c`$|⁠A vector lying in the plane of $`b`$⁠ and $`c`$⁠, perpendicular to $`a`$|
+|⁠Computation Rule|Determinant of a $`3 \times 3`$ matrix: $`\det \begin{bmatrix} a & b & c \end{bmatrix}`$|BAC-CAB rule: $`b(a \cdot c) - c(a \cdot b)`$|
+|Order & Grouping|Cyclic shifts leave it unchanged: $`a \cdot (b \times c) = b \cdot (c \times a)`$|Not associative: $`a \times (b \times c) \neq (a \times b) \times c`$|
+
+### Key Takeaways
+
+- When it equals zero:
+   - **The scalar triple product** is $`0`$⁠ when all three vectors lie on the same flat plane (coplanar), <br>
+     making the volume of the box zero.
+   - **The vector triple product** is $`0`$⁠ when $`b`$⁠ and $`c`$⁠ are parallel ($`b \times c = 0`$), or <br>
+     when $`a`$⁠ is perpendicular to the plane containing $`b`$⁠ and $`c`$⁠.
+- Robotics & Physics Example:
+   - You see the **vector triple product** in rigid-body kinematics when computing **centripetal**(向心的) <br>
+     acceleration: $`a_c = \omega \times (\omega \times r)`$. Applying the **BAC-CAB rule** expands this <br>
+     to $`\omega(\omega \cdot r) - r(\omega \cdot \omega)`$, which simplifies to $`-\Vert\omega\Vert^2 r`$ <br>
+     when $`\omega \perp r`$. 
+
+
+
+
+
+
+
+
+
+
+
 ## Reference
 1. [Triple product](https://en.wikipedia.org/wiki/Triple_product)
+2. [Scalar Triple Product](https://mathworld.wolfram.com/ScalarTripleProduct.html)
