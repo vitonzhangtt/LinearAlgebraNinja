@@ -40,15 +40,43 @@ $`{\displaystyle (\mathbf {a} \cdot (\mathbf {b} \times \mathbf {c} ))\,\mathbf 
 
 ## Vector Triple Product
 
-The **vector triple product** is ** the cross product of one vector with the cross product of two other vectors**,
+The **vector triple product** is **the cross product of one vector with the cross product of two other vectors**,
 written as $`\mathbf{a} \times (\mathbf{b} \times \mathbf{c})`$ or $`(\mathbf{a} \times \mathbf{b}) \times \mathbf{c}`$. Unlike the **scalar triple product** $`\mathbf{a} \cdot (\mathbf{b} \times \mathbf{c})`$, which 
 **outputs a single number** (volume), the **vector triple product** outputs a **3D vector**. 
 
+### Key Properties
+
+- **Resulting Direction**: The output vector $`\mathbf{a} \times (\mathbf{b} \times \mathbf{c})`$ always lies in the plane spanned by $`\mathbf{b}\]⁠ and \[\mathbf{c}`$⁠. Because \(\mathbf{b} \times \mathbf{c}\) is perpendicular to that plane, taking another cross product rotates the result back into the plane.
+- Non-Associativity: Parentheses are essential because changing the grouping changes the plane the result lies in:\[\mathbf{a}\times (\mathbf{b}\times \mathbf{c})\ne (\mathbf{a}\times \mathbf{b})\times \mathbf{c}\]
+- Expansion (BAC-CAB Rule): It simplifies into a linear combination of the vectors inside the parentheses: \[\mathbf{a}\times (\mathbf{b}\times \mathbf{c})=\mathbf{b}(\mathbf{a}\cdot \mathbf{c})-\mathbf{c}(\mathbf{a}\cdot \mathbf{b})\]
 
 
+### A 3D visual diagram showing how $`\mathbf{a} \times (\mathbf{b} \times \mathbf{c})`$ projects back into the $`\mathbf{b}\]⁠-\[\mathbf{c}`$ plane
 
+<img width="1134" height="1185" alt="image" src="https://github.com/user-attachments/assets/93afa393-c6bd-497a-a3d2-53da00a49aa0" />
 
+#### How the Two-Step Projection Works
 
+##### Step 1 — Leave the Plane ($`\mathbf{b} \times \mathbf{c}`$):
+
+Vectors $`\mathbf{b} = (2, 0, 0)`$ and $`\mathbf{c} = (1, 2, 0)`$ both have $`z = 0`$, so they define the horizontal 
+$`xy`$-plane. Taking their cross product produces a normal vector strictly perpendicular to that plane: <br>
+
+$`\mathbf{b}\times \mathbf{c}=(0,0,4)`$
+
+##### Step 2 — Return to the Plane ($`\mathbf{a} \times (\mathbf{b} \times \mathbf{c})`$):
+
+Any vector crossed with the normal vector $`(0, 0, 4)`$ must be perpendicular to the $`z`$⁠-axis, forcing its 
+$`z`$⁠-component back to $`0`$⁠. Crossing $`\mathbf{a} = (1, 1, 2)`$ with $`(0, 0, 4)`$ gives: <br>
+
+$`\mathbf{a}\times (\mathbf{b}\times \mathbf{c})=(1,1,2)\times (0,0,4)=(4,-4,0)`$
+
+##### Verification via BAC-CAB:
+
+The result $`(4, -4, 0)`$ is a direct linear combination of $`\mathbf{b}`$ and $`\mathbf{c}`$⁠ within 
+the $`z = 0`$ plane: <br>
+
+$`\mathbf{b}(\mathbf{a}\cdot \mathbf{c})-\mathbf{c}(\mathbf{a}\cdot \mathbf{b})=(2,0,0)(3)-(1,2,0)(2)=(6,0,0)-(2,4,0)=(4,-4,0)`$
 
 
 
