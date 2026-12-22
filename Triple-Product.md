@@ -51,7 +51,7 @@ written as $`\mathbf{a} \times (\mathbf{b} \times \mathbf{c})`$ or $`(\mathbf{a}
 - Expansion (BAC-CAB Rule): It simplifies into a linear combination of the vectors inside the parentheses: \[\mathbf{a}\times (\mathbf{b}\times \mathbf{c})=\mathbf{b}(\mathbf{a}\cdot \mathbf{c})-\mathbf{c}(\mathbf{a}\cdot \mathbf{b})\]
 
 
-### A 3D visual diagram showing how $`\mathbf{a} \times (\mathbf{b} \times \mathbf{c})`$ projects back into the $`\mathbf{b}\]⁠-\[\mathbf{c}`$ plane
+### A 3D visual diagram showing how $`\mathbf{a} \times (\mathbf{b} \times \mathbf{c})`$ projects back into the $`\mathbf{b}`$⁠-$`\mathbf{c}`$ plane
 
 <img width="1134" height="1185" alt="image" src="https://github.com/user-attachments/assets/93afa393-c6bd-497a-a3d2-53da00a49aa0" />
 
