@@ -40,6 +40,23 @@ $`{\displaystyle (\mathbf {a} \cdot (\mathbf {b} \times \mathbf {c} ))\,\mathbf 
 
 ## Vector Triple Product
 
+The **vector triple product** is ** the cross product of one vector with the cross product of two other vectors**,
+written as $`\mathbf{a} \times (\mathbf{b} \times \mathbf{c})`$ or $`(\mathbf{a} \times \mathbf{b}) \times \mathbf{c}`$. Unlike the **scalar triple product** $`\mathbf{a} \cdot (\mathbf{b} \times \mathbf{c})`$, which 
+**outputs a single number** (volume), the **vector triple product** outputs a **3D vector**. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
