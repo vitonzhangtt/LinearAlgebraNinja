@@ -46,9 +46,16 @@ written as $`\mathbf{a} \times (\mathbf{b} \times \mathbf{c})`$ or $`(\mathbf{a}
 
 ### Key Properties
 
-- **Resulting Direction**: The output vector $`\mathbf{a} \times (\mathbf{b} \times \mathbf{c})`$ always lies in the plane spanned by $`\mathbf{b}\]⁠ and \[\mathbf{c}`$⁠. Because \(\mathbf{b} \times \mathbf{c}\) is perpendicular to that plane, taking another cross product rotates the result back into the plane.
-- Non-Associativity: Parentheses are essential because changing the grouping changes the plane the result lies in:\[\mathbf{a}\times (\mathbf{b}\times \mathbf{c})\ne (\mathbf{a}\times \mathbf{b})\times \mathbf{c}\]
-- Expansion (BAC-CAB Rule): It simplifies into a linear combination of the vectors inside the parentheses: \[\mathbf{a}\times (\mathbf{b}\times \mathbf{c})=\mathbf{b}(\mathbf{a}\cdot \mathbf{c})-\mathbf{c}(\mathbf{a}\cdot \mathbf{b})\]
+- **Resulting Direction**: The output vector $`\mathbf{a} \times (\mathbf{b} \times \mathbf{c})`$ always lies
+  in the plane spanned by $`\mathbf{b}\]⁠ and \[\mathbf{c}`$⁠. Because $`\mathbf{b} \times \mathbf{c}`$ is
+  perpendicular to that plane, taking another cross product rotates the result back into the plane.
+- **Non-Associativity**: Parentheses are essential because changing the grouping changes the plane the result
+  lies in: <br>
+  $`\mathbf{a}\times (\mathbf{b}\times \mathbf{c})\ne (\mathbf{a}\times \mathbf{b})\times \mathbf{c}`$
+- **Expansion** (**BAC-CAB Rule**): It simplifies into a linear combination of the vectors inside the
+  parentheses: <br>
+  $`\mathbf{a}\times (\mathbf{b}\times \mathbf{c})=\mathbf{b}(\mathbf{a}\cdot \mathbf{c})-\mathbf{c}(\mathbf{a}\cdot \mathbf{b})`$
+
 
 
 ### A 3D visual diagram showing how $`\mathbf{a} \times (\mathbf{b} \times \mathbf{c})`$ projects back into the $`\mathbf{b}`$⁠-$`\mathbf{c}`$ plane
