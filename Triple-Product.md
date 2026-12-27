@@ -159,6 +159,37 @@ while the vector triple product produces a **new 3D vector**.
      when $`\omega \perp r`$. 
 
 
+## Vector Triple Product Identity
+
+The **vector triple product identity** (commonly known as the **BAC-CAB rule**) expresses the cross product <br>
+of a vector with the cross product of two other vectors as a linear combination of the vectors inside <br>
+the parentheses:
+
+<img width="275" height="32" alt="" src="https://github.com/user-attachments/assets/639189df-7470-43c3-82c5-e125fe81608f" />
+
+
+### Key Forms & Properties
+
+- **Standard Form (BAC-CAB)**: <br>
+  <img width="275" height="30" alt="" src="https://github.com/user-attachments/assets/d0791c24-3762-4710-a531-ba35d32a0738" />
+- **Left-Associated Form**: Because the cross product is **not associative**, parentheses matter: <br>
+<img width="279" height="30" alt="" src="https://github.com/user-attachments/assets/d20a0288-f535-4056-a495-d13a6d016ac8" />
+- Geometric Meaning: The resulting vector lies entirely within the plane spanned by $`\mathbf{b}`$⁠ and $`\mathbf{c}`$⁠ (since it is perpendicular to $`\mathbf{b} \times \mathbf{c}`$, which is normal to that plane).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
