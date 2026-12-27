@@ -154,7 +154,7 @@ while the vector triple product produces a **new 3D vector**.
      when $`a`$⁠ is perpendicular to the plane containing $`b`$⁠ and $`c`$⁠.
 - Robotics & Physics Example:
    - You see the **vector triple product** in rigid-body kinematics when computing **centripetal**(向心的) <br>
-     acceleration: $`a_c = \omega \times (\omega \times r)`$. Applying the **BAC-CAB rule** expands this <br>
+     acceleration: $`a_c = \omega \times (\omega \times r)`$. Applying the [**BAC-CAB rule**](#vector-triple-product-identity) expands this <br>
      to $`\omega(\omega \cdot r) - r(\omega \cdot \omega)`$, which simplifies to $`-\Vert\omega\Vert^2 r`$ <br>
      when $`\omega \perp r`$. 
 
