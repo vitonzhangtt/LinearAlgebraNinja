@@ -174,12 +174,46 @@ the parentheses:
   <img width="275" height="30" alt="" src="https://github.com/user-attachments/assets/d0791c24-3762-4710-a531-ba35d32a0738" />
 - **Left-Associated Form**: Because the cross product is **not associative**, parentheses matter: <br>
   <img width="279" height="30" alt="" src="https://github.com/user-attachments/assets/d20a0288-f535-4056-a495-d13a6d016ac8" /> <br>
-- **Geometric Meaning**: The resulting vector lies entirely within the plane spanned by $`\mathbf{b}`$⁠ and $`\mathbf{c}`$⁠ (since it is perpendicular to $`\mathbf{b} \times \mathbf{c}`$, which is normal to that plane).
+- **Geometric Meaning**: The resulting vector lies entirely within the plane spanned by $`\mathbf{b}`$⁠ and <br>
+  $`\mathbf{c}`$⁠ (since it is perpendicular to $`\mathbf{b} \times \mathbf{c}`$, which is normal to that plane).
+- **Skew-Symmetric Matrix Equivalent**: For any unit vector $`\hat{\omega }`$⁠ and vector $`\mathbf{v}`$⁠ in <br>
+  $`\mathbb{R}^{3}`$⁠, applying this identity yields the matrix operator relationship: <br>
+  <img width="302" height="30" alt="" src="https://github.com/user-attachments/assets/50360a13-bc21-4468-b5fb-591d90520ab9" />
+
+### Proof of Skew-Symmetric Matrix Equivalent
+
+You can prove the matrix operator relationship $`[\hat{\omega}]^2 \mathbf{v} = \hat{\omega} \times (\hat{\omega} \times \mathbf{v}) = (\hat{\omega}\hat{\omega}^T - I)\mathbf{v}`$ in two ways: <br>
+directly via the **vector triple product (BAC-CAB rule)** or through explicit $`3 \times 3`$ matrix multiplication.
+
+#### Method 1: Using the Vector Triple Product (Conceptual Proof)
+
+- 1. **Connect the skew-symmetric matrix $`[\hat{\omega}]`$ to the cross product**: <br>
+     For any vector $`\hat{\omega} = (\omega_1, \omega_2, \omega_3)^T \in \mathbb{R}^3`$, its skew-symmetric matrix representation $`[\hat{\omega}] \in \mathfrak{so}(3)`$ is defined so that matrix-vector multiplication <br>
+     equals the cross product: <br>
+
+     <img width="271" height="30" alt="" src="https://github.com/user-attachments/assets/d08db6de-37f1-499f-b05c-28d7c0663927" />
+- 2. **Apply the operator twice**: <br>
+     Apply $`\mathbf{a} \times (\mathbf{b} \times \mathbf{c}) = \mathbf{b}(\mathbf{a} \cdot \mathbf{c}) - \mathbf{c}(\mathbf{a} \cdot \mathbf{b})`$ with $`\mathbf{a} = \hat{\omega}`$, $`\mathbf{b} = \hat{\omega}`$, and $`\mathbf{c} = \mathbf{v}`$: <br>
+
+     <img width="286" height="36" alt="" src="https://github.com/user-attachments/assets/1dcf1d8c-d90c-4b71-ad53-788cb87e5c74" />
+- 3. **Expand using the BAC-CAB rule**: <br>
+     Apply $`\mathbf{a} \times (\mathbf{b} \times \mathbf{c}) = \mathbf{b}(\mathbf{a} \cdot \mathbf{c}) - \mathbf{c}(\mathbf{a} \cdot \mathbf{b})`$ with $`\mathbf{a} = \hat{\omega}\), \(\mathbf{b} = \hat{\omega}\), and \(\mathbf{c} = \mathbf{v}`$: <br>
+     <img width="292" height="32" alt="Screen Shot 2026-12-28 at 14 48 30" src="https://github.com/user-attachments/assets/775998c8-2de8-4911-9a5c-65ec2a96d673" />
+
+- 4. **Convert dot products into matrix transposes**: <br>
+  - Since $`\hat{\omega }`$⁠ is a unit vector, $`\hat{\omega} \cdot \hat{\omega} = \Vert\hat{\omega}\Vert^2 = 1`$.
+  - In **column-vector notation**, the **scalar dot product** $`\hat{\omega} \cdot \mathbf{v}`$ is written as <br>
+    $`\hat{\omega}^T \mathbf{v}`$. Because $`\hat{\omega}^T \mathbf{v}`$ is a scalar, you can move it to the <br>
+    right of the vector $`\hat{\omega }`$: <br>
+    <img width="392" height="32" alt="" src="https://github.com/user-attachments/assets/b6981952-f764-4ec8-a0bb-f8626514a1f0" />
+
+Since this holds for every vector $`\mathbf{v} \in \mathbb{R}^3`$, the matrices themselves are equal: <br>
+$`[\hat{\omega}]^2 = \hat{\omega}\hat{\omega}^T - I`$. 
+
+#### Method 2: Direct $`3 \times 3`$ Matrix Multiplication (Component Proof) 
 
 
-
-
-
+### Proof of Vector Triple Product Identity
 
 
 
