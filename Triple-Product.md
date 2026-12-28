@@ -197,7 +197,7 @@ directly via the **vector triple product (BAC-CAB rule)** or through explicit $`
 
      <img width="286" height="36" alt="" src="https://github.com/user-attachments/assets/1dcf1d8c-d90c-4b71-ad53-788cb87e5c74" />
 - 3. **Expand using the BAC-CAB rule**: <br>
-     Apply $`\mathbf{a} \times (\mathbf{b} \times \mathbf{c}) = \mathbf{b}(\mathbf{a} \cdot \mathbf{c}) - \mathbf{c}(\mathbf{a} \cdot \mathbf{b})`$ with $`\mathbf{a} = \hat{\omega}\), \(\mathbf{b} = \hat{\omega}\), and \(\mathbf{c} = \mathbf{v}`$: <br>
+     Apply $`\mathbf{a} \times (\mathbf{b} \times \mathbf{c}) = \mathbf{b}(\mathbf{a} \cdot \mathbf{c}) - \mathbf{c}(\mathbf{a} \cdot \mathbf{b})`$ with $`\mathbf{a} = \hat{\omega}`$, $`\mathbf{b} = \hat{\omega}`$, and $`\mathbf{c} = \mathbf{v}`$: <br>
      <img width="292" height="32" alt="Screen Shot 2026-12-28 at 14 48 30" src="https://github.com/user-attachments/assets/775998c8-2de8-4911-9a5c-65ec2a96d673" />
 
 - 4. **Convert dot products into matrix transposes**: <br>
