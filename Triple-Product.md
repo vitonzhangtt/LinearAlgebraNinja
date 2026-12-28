@@ -176,7 +176,7 @@ the parentheses:
   <img width="279" height="30" alt="" src="https://github.com/user-attachments/assets/d20a0288-f535-4056-a495-d13a6d016ac8" /> <br>
 - **Geometric Meaning**: The resulting vector lies entirely within the plane spanned by $`\mathbf{b}`$⁠ and <br>
   $`\mathbf{c}`$⁠ (since it is perpendicular to $`\mathbf{b} \times \mathbf{c}`$, which is normal to that plane).
-- **Skew-Symmetric Matrix Equivalent**: For any unit vector $`\hat{\omega }`$⁠ and vector $`\mathbf{v}`$⁠ in <br>
+- [**Skew-Symmetric Matrix Equivalent**](#proof-of-skew-symmetric-matrix-equivalent): For any unit vector $`\hat{\omega }`$⁠ and vector $`\mathbf{v}`$⁠ in <br>
   $`\mathbb{R}^{3}`$⁠, applying this identity yields the matrix operator relationship: <br>
   <img width="302" height="30" alt="" src="https://github.com/user-attachments/assets/50360a13-bc21-4468-b5fb-591d90520ab9" />
 
